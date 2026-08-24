@@ -1,0 +1,1 @@
+Personal GitHub Pages site. Hosts the Tesla Fleet API public key at `.well-known/appspecific/com.tesla.3p.public-key.pem` for the Home Assistant `tesla_fleet` integration (Powerwall energy data; see the home-automation repo).
